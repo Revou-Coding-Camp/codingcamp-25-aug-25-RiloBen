@@ -1,0 +1,21 @@
+.logo {
+    height: 50px;
+    width: auto; /* supaya gambar tidak gepeng */
+}
+
+.header {
+    height: 50px;
+    background-color: grey;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+
+}
+
+.nav {
+    display: flex;
+    gap: 10px;
+
+}
