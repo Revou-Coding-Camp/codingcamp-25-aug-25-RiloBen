@@ -20,10 +20,10 @@
          <!-- navbar -->
          <nav class="nav">
             <a class="border p-[6px]" href="#home-page">Home</a>
-            <a class="border p-[6px]" href="">Our Profile</a>
-            <a class="border p-[6px]" href="">Gallery</a>
-            <a class="border p-[6px]" href="">Message Us</a>
-        
+            <a class="border p-[6px]" href="#our-profile">Our Profile</a>
+            <a class="border p-[6px]" href="#gallery">Gallery</a>
+            <a class="border p-[6px]" href="#contact-us">Message Us</a>
+
          </nav>
           
     </header>
@@ -33,45 +33,85 @@
     <main>
         <!-- home -->
         <section id="home-page" class="min-h-[500px]">
-            <header class="text-center font-bold">
-                <h2>Welcome <span id="username"></span> to Our Website</h2>
+            <header class="text-left  pl-10 pt-10">
+                <h1 class="text-3xl font-bold">Welcome <span id="username"></span> to Our Website</h1>
+                <br/>
+                <h2 class="font-bold text-xl">About the Company</h2>
+                <p>RevoU is an online school or edutech platform that offers intensive and practical learning programs to equip individuals with in-demand digital skills in the digital era, such as Digital Marketing, Data Analytics, Product Management, and Software Engineering.</p>
             </header>
-            <form>
-                
-            </form>
         </section >
 
         <hr/>
 
         <!-- our profile -->
-        <section class="min-h-[500px]">
-            <header class="text-center font-bold">
-                <h2>Our Profile</h2>
+        <section id="our-profile" class="min-h-[500px]">
+            <header>
+                <h2 class="text-center font-bold text-xl">Our Profile</h2>
+                <h3 class="text-left  pl-10 pt-10 font-bold">Our Visions</h3>
+                <ol class="list-decimal pl-10">
+                    <li>To become the leading online education platform that empowers individuals with future-ready digital skills.</li>
+                    <li>To bridge the gap between education and industry needs by providing practical and relevant learning experiences.</li>
+                    <li>To foster a community of lifelong learners who are adaptable, innovative, and capable of thriving in the digital economy.</li>
+                </ol>
+                <br/>
+                <h3 class="text-left  pl-10 font-bold">Our Missions</h3>
+                <ol class="list-decimal pl-10">
+                    <li>To provide high-quality, accessible, and affordable education to learners worldwide.</li>
+                    <li>To continuously innovate and improve our learning programs based on industry trends and learner feedback.</li>
+                    <li>To build strong partnerships with industry leaders and organizations to enhance our curriculum and job placement opportunities.</li>
+                </ol>
             </header>
         </section>
             
         <hr/>
 
         <!-- gallery -->
-        <section class="min-h-[500px]">
+        <section id="gallery" class="min-h-[500px]">
             <header class="text-center font-bold">
-                <h2>Gallery</h2>
+                <h2 class="text-xl">Gallery</h2>
+                <div class="flex justify-center gap-4 pt-10">
+                    <img src="https://media.istockphoto.com/id/1500285927/photo/young-woman-a-university-student-studying-online.jpg?s=612x612&w=0&k=20&c=yvFDnYMNEJ6WEDYrAaOOLXv-Jhtv6ViBRXSzJhL9S_k=" class="w-1/4"/>
+                    <img src="https://media.istockphoto.com/id/1425235236/photo/side-view-of-youthful-african-american-schoolboy-working-in-front-of-laptop.jpg?s=612x612&w=0&k=20&c=-mIYq_YHruqvNr5DZ4GMf7BrwKNug3M3U_JwLnIxvLU=" class="w-1/4"/>
+                    <img src="https://media.istockphoto.com/id/2105091005/photo/young-student-taking-notes-while-e-learning-on-laptop-at-the-university.jpg?s=612x612&w=0&k=20&c=5AoTWNFmHm-HeQfx0FzB3LPm3MKQXgokYelEvmC_47E=" class="w-1/4"/>
             </header>
         </section>
 
         <hr/> 
 
         <!-- contact us -->
-        <section class="min-h-[500px]">
+        <section id="contact-us" class="min-h-[500px] pb-10">
             <header class="text-center font-bold">
-                <h2>Contact Us</h2>
+                <h2 class="text-xl">Contact Us</h2>
             </header>
-            <form class="flex flex-col items-center gap-4 mt-4">
-                <input type="text" id="name-input" placeholder="Name" class="border p-2 w-1/3"/>
-                <button type="submit" onclick="validateForm();" class="bg-blue-500 text-white px-4 py-2 rounded">Send</button>
+            <div class="flex justify-center-safe gap-100">
+                <form class="flex flex-col gap-4 mt-4 pl-4">
+                    <label>Nama</label>
+                    <input type="text" id="name-input" placeholder="Name" class="border w-50"/>
+                    <label>Tanggal Lahir</label>
+                    <input type="date" id="date-input" class="border w-50"/>
+                    <label>Jenis Kelamin</label>
+                    <div>
+                        <input type="radio" id="laki" name="gender" value="Laki-laki"> Laki-laki
+                        <input type="radio" id="perempuan" name="gender" value="Perempuan"> Perempuan
+                    </div>
+                    <input type="text" id="message-input" placeholder="Message" class="border w-80 h-40"/>
+                    <button type="submit" class="bg-blue-500 text-white w-20 h-10 rounded">Send</button>
+                </form>
+                <div class="border w-100">
+                    <p class="mt-4 pl-4">Nama           :<span id="name"></span></p>
+                    <p class="mt-4 pl-4">Tanggal Lahir  :<span id="date"></span></p>
+                    <p class="mt-4 pl-4">Jenis Kelamin  :<span id="gender"></span></p>
+                    <p class="mt-4 pl-4">Message        :<span id="message"></span></p>
+                    <br/>
+                    <p class="mt-4 pl-4">Current time   :<span id="current-time"></span></p>
+                </div>
+            </div>
+
+            
         </section>
     </main>
-    <footer class="text-center">
+    <hr/>
+    <footer class="text-center pt-20">
         <p>Created by Revou Team</p>
     </footer>
     <script src="js/script.js"></script>
